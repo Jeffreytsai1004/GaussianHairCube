@@ -143,8 +143,8 @@ call :check_pyinstaller
 if %errorlevel% neq 0 goto :error
 
 REM Check icon file
-if not exist "assets\icon.ico" (
-    echo ERROR: Icon file assets\icon.ico not found
+if not exist "icons\icon.ico" (
+    echo ERROR: Icon file icons\icon.ico not found
     goto :error
 )
 
@@ -186,8 +186,8 @@ call :check_pyinstaller
 if %errorlevel% neq 0 goto :error
 
 REM Check icon file
-if not exist "assets\icon.ico" (
-    echo ERROR: Icon file assets\icon.ico not found
+if not exist "icons\icon.ico" (
+    echo ERROR: Icon file icons\icon.ico not found
     goto :error
 )
 
@@ -228,8 +228,8 @@ call :check_pyinstaller
 if %errorlevel% neq 0 goto :error
 
 REM Check icon file
-if not exist "assets\icon.ico" (
-    echo ERROR: Icon file assets\icon.ico not found
+if not exist "icons\icon.ico" (
+    echo ERROR: Icon file icons\icon.ico not found
     goto :error
 )
 

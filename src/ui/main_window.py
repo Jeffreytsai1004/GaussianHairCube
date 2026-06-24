@@ -1025,8 +1025,8 @@ class MainWindow(CTkDnD if HAS_DND else ctk.CTk):
                 base_path = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
             
             # Try to load .ico file
-            icon_ico_path = os.path.join(base_path, 'assets', 'icon.ico')
-            icon_png_path = os.path.join(base_path, 'assets', 'icon.png')
+            icon_ico_path = os.path.join(base_path, 'icons', 'icon.ico')
+            icon_png_path = os.path.join(base_path, 'icons', 'icon.png')
             
             # Set iconbitmap for Windows title bar
             if os.path.exists(icon_ico_path):
